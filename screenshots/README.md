@@ -1,29 +1,29 @@
 # Screenshots
 
-### підсумок тестів
+### Automated Test Suite Summary (`pytest -q`)
 
-![підсумок тестів](01_tests.png)
+![Automated test suite output: 15 pytest checks passing](01_tests.png)
 
-### вивантажений файл, відкритий як таблиця
+### Exported Snapshot History CSV (Spreadsheet View)
 
-![вивантажений файл, відкритий як таблиця](02_dash1_export1.png)
+![Exported price_monitor_history CSV opened as a spreadsheet table](02_dash1_export1.png)
 
-### дашборд: перший екран
+### Streamlit Dashboard: Overview Tab (KPIs, Latest Snapshots & Alert Feed)
 
-![дашборд: перший екран](02_dash1_overview.png)
+![Streamlit dashboard overview: KPI metrics, latest SKU snapshots, and change alert feed](02_dash1_overview.png)
 
-### дашборд: уся сторінка
+### Streamlit Dashboard: Full Overview Page (Expanded Change & Anomaly Feed)
 
-![дашборд: уся сторінка](02_dash1_overview_full.png)
+![Streamlit dashboard full overview page showing latest snapshots and expanded change alert feed](02_dash1_overview_full.png)
 
-### вкладка: price stock rank trajectorie
+### Streamlit Dashboard: Price, Stock & Rank Trajectories Tab
 
-![вкладка: price stock rank trajectorie](02_dash1_tab2_price-stock-rank-trajectorie.png)
+![Streamlit dashboard trajectories tab with price history, stock velocity, category rank, and sellers/reviews charts](02_dash1_tab2_price-stock-rank-trajectorie.png)
 
-### пісочниця: HTML розібрано за CSS-селекторами
+### Streamlit Dashboard: Live HTML & CSS Selector Parser Sandbox
 
-![пісочниця: HTML розібрано за CSS-селекторами](02_dash1_tab3_parsed.png)
+![Streamlit dashboard parser sandbox showing HTML input, CSS selector controls, JSON-LD fallback, and parsed ProductSnapshot JSON](02_dash1_tab3_parsed.png)
 
-### довідка CLI
+### CLI Help & Available Options (`--help`)
 
-![довідка CLI](04_cli_1.png)
+![CLI help output listing --simulate-days, --scrape-books, --report, --export-csv, and --parse-html-file](04_cli_1.png)
